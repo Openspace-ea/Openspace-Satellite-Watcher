@@ -40,6 +40,8 @@
 - **TREA-01 卫星视图**：右侧遥测面板上方展示卫星线框示意图，含跟踪按钮
 - **面板折叠**：左侧"任务规划"面板与右侧"遥测仪表盘"面板均支持一键缩进折叠，大屏复位键可将视角重置为东亚上空
 
+![image](https://github.com/Openspace-ea/Openspace-Satellite-Watcher/blob/main/img/%E4%BB%BB%E5%8A%A1%E4%B8%AD%E5%BF%83.gif)
+
 ### 第一视角驾驶舱（First-Person Cockpit）
 
 通过任务中心或直接访问 `/cockpit` 进入 TREA-01 第一视角追尾驾驶舱，沉浸式体验卫星轨道飞行：
@@ -49,6 +51,8 @@
 - **昼夜变化**：地球随光照自转呈现真实昼夜过渡
 - **遥测仪表盘**：向第一视角驾驶舱与任务中心复用高密度紧凑遥测面板，3×3 网格无需滚动即展示位置、速度、姿态、燃料、电池、载荷、链路、告警与轨道参数
 - **卫星线框示意图**：驾驶舱内显示 TREA-01 卫星线框图，增强驾驶舱沉浸感
+
+![image](https://github.com/Openspace-ea/Openspace-Satellite-Watcher/blob/main/img/%E7%AC%AC%E4%B8%80%E8%A7%86%E8%A7%92.gif)
 
 ### 数据导入
 
