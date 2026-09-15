@@ -4,6 +4,9 @@
 
 应用基于 TLE 轨道数据实时计算并可视化近地轨道卫星的位置与轨迹。支持 2D / 3D 双视角切换、时间回放、星座导入与卫星管理；内置 **TREA-01 遥感任务仿真闭环**（任务规划 → 变轨可视化 → 成像仿真 → 报告导出）与 **第一视角驾驶舱**，并集成 **AI 大模型辅助任务规划**。
 
+![image](https://github.com/Openspace-ea/Openspace-Satellite-Watcher/blob/main/img/%E5%8D%AB%E6%98%9F%E8%A7%82%E6%B5%8B.gif)
+
+
 ***
 
 ## 功能介绍
